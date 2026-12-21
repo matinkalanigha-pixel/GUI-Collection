@@ -1,55 +1,118 @@
 # ASCII Metro
 
-An experimental ASCII subway animation built with Python, Pygame, and NumPy.
+An experimental ASCII subway simulation built with **Python, Pygame, and NumPy**.
 
-The project recreates a subway platform using ASCII characters, featuring an approaching train, animated doors, passengers, lighting, and a CCTV-style view.
+This project is an attempt to recreate a subway environment using ASCII characters, combining perspective rendering, animated trains, passengers, lighting, and a terminal-inspired visual style.
+
+## Preview
+
+![ASCII Metro Preview](./metro-preview.png)
+
+*An illustrative preview of the current project. The actual appearance may vary slightly depending on the rendering environment.*
 
 ## Project Status
 
-**Work in Progress**
+**Work in Progress — Contributions Welcome!**
 
-This project is still experimental and does not yet accurately reproduce all aspects of its original visual reference.
+This project is still experimental and is not yet an accurate recreation of the original visual reference.
 
-There is still room for improvement in visual accuracy, perspective, lighting, train movement, and passenger animation.
+There are several aspects that could be improved, including visual accuracy, perspective, lighting, animation smoothness, and performance.
+
+I'm sharing it publicly because I'd like to continue developing it and hopefully get help from other developers along the way.
+
+## Features
+
+- ASCII-based subway environment.
+- Perspective-based scene rendering.
+- Animated train arrival and departure.
+- Opening and closing train doors.
+- Passenger boarding and leaving.
+- Procedural lighting and surface shading.
+- CCTV-style platform view.
+- Live clock and BPM information.
+- Cached character rendering to reduce unnecessary rendering overhead.
 
 ## Requirements
 
 - Python 3
 - Pygame
 - NumPy
+- Git
 
 ## Installation
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/matinkalanigha-pixel/GUI-Collection.git
 ```
 
-Install dependencies:
+### 2. Enter the project directory
 
 ```bash
-python3 -m pip install -r requirements.txt
+cd GUI-Collection/ASCII-METRO
 ```
 
-Run:
+### 3. Create a virtual environment
 
 ```bash
-python3 metro.py
+python3 -m venv .venv
+```
+
+Activate it:
+
+**Linux / macOS:**
+
+```bash
+source .venv/bin/activate
+```
+
+**Windows:**
+
+```powershell
+.venv\Scripts\activate
+```
+
+### 4. Install dependencies
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+### 5. Run the project
+
+```bash
+python metro.py
 ```
 
 Press `Q` or `ESC` to exit.
 
-## Contributions Welcome
+## Contributing
 
-I know this project is not perfect yet, and I would appreciate help from other developers who are interested in improving it.
+**Your help is welcome!**
 
-Suggestions, bug reports, optimizations, and pull requests are welcome.
+I know this project is not perfect yet, and there is still plenty of room for improvement.
 
-Feel free to explore the code, improve existing features, and help make the simulation more accurate and visually appealing.
+If you're interested in Python, ASCII graphics, computer graphics, or animation, I'd appreciate your help.
 
-Every contribution is appreciated.
+Some areas that could benefit from contributions:
+
+- Improving the visual accuracy of the environment.
+- Enhancing perspective and rendering quality.
+- Making train and passenger animations more natural.
+- Improving lighting and visual effects.
+- Optimizing performance for older computers.
+- Fixing bugs and suggesting new features.
+
+Feel free to open an issue, share suggestions, or submit a pull request.
+
+You don't need to make a huge change. Even a small improvement is appreciated!
 
 ## Inspiration
 
 Inspired by **@ascii.terminal.dreams — epilogue: dismissal**.
+
+## Author
+
+Created by [matinkalanigha-pixel](https://github.com/matinkalanigha-pixel).
