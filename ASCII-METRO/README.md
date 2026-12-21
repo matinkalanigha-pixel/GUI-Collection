@@ -90,7 +90,7 @@ Press `Q` or `ESC` to exit.
 
 ## Contributing
 
-**Your help is welcome!**
+**Welcome to your Help section!**
 
 I know this project is not perfect yet, and there is still plenty of room for improvement.
 
@@ -108,6 +108,8 @@ Some areas that could benefit from contributions:
 Feel free to open an issue, share suggestions, or submit a pull request.
 
 You don't need to make a huge change. Even a small improvement is appreciated!
+
+Thank you for helping me.
 
 ## Inspiration
 
